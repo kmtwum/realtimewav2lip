@@ -7,7 +7,10 @@ torch
 tqdm
 numba
 setuptools
-flask==3.0.3
 openvino==2024.1.0
 batch-face==1.4.0
 watchdog==4.0.0
+fastapi
+uvicorn[standard]
+httpx
+python-multipart
